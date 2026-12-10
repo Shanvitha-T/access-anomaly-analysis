@@ -67,3 +67,17 @@ def test_charts_are_created(tmp_path):
         "findings_by_pattern.png",
     ]
     assert all((tmp_path / n).stat().st_size > 5000 for n in names)
+
+def test_outlier_threshold_sensitivity(monkeypatch, planted):
+    """A looser threshold never flags fewer people, and the planted outliers survive at 2.5."""
+    employees, accounts = detect.load("data")
+    profile = detect.employee_profile(employees, accounts)
+
+    counts = {}
+    for z in [2.5, 3.0, 3.5]:
+        monkeypatch.setattr(detect, "OUTLIER_Z", z)
+        counts[z] = set(detect.find_access_outliers(profile)["employee_id"])
+
+    assert len(counts[2.5]) >= len(counts[3.0]) >= len(counts[3.5])
+    assert ids(planted, "access_outlier") <= counts[2.5]
+    assert len(counts[3.0]) == 6
