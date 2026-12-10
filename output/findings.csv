@@ -1,0 +1,28 @@
+pattern,severity,employee_id,name,department,n_accounts,n_admin,detail
+privilege_creep,High,E0022,Patty Perez,Finance,7,6,Admin on 6 applications
+privilege_creep,High,E0062,Gerald Hensley,Sales,6,6,Admin on 6 applications
+privilege_creep,High,E0069,James Brown,Sales,6,6,Admin on 6 applications
+privilege_creep,High,E0139,David Alvarez,HR,7,6,Admin on 6 applications
+privilege_creep,High,E0322,Charles Shah,Marketing,6,6,Admin on 6 applications
+privilege_creep,High,E0333,Jordan Bates,Marketing,7,6,Admin on 6 applications
+privilege_creep,High,E0351,Ana Hill,HR,7,6,Admin on 6 applications
+privilege_creep,High,E0375,Charles Schultz,HR,7,6,Admin on 6 applications
+sod_conflict,High,E0055,Shannon Jones,Marketing,5,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0062,Gerald Hensley,Sales,6,6,Admin on both Payroll and General Ledger
+sod_conflict,High,E0076,Sarah Moore,HR,4,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0080,Lisa Barnes,Sales,4,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0093,Denise Jacobs,Marketing,4,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0154,Devon Flores,HR,5,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0236,Kathryn Snyder,Operations,6,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0251,Isaiah Avila,Marketing,5,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0338,Charles Lester,Marketing,4,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0351,Ana Hill,HR,7,6,Admin on both Payroll and General Ledger
+sod_conflict,High,E0375,Charles Schultz,HR,7,6,Admin on both Payroll and General Ledger
+sod_conflict,High,E0380,Megan Nelson,Legal,4,2,Admin on both Payroll and General Ledger
+sod_conflict,High,E0385,Aimee Turner,Sales,4,2,Admin on both Payroll and General Ledger
+access_outlier,Medium,E0075,Amy Silva,HR,8,0,8 accounts (z-score 3.3)
+access_outlier,Medium,E0126,Erin Edwards,Finance,8,0,8 accounts (z-score 3.3)
+access_outlier,Medium,E0195,John Bishop,Sales,8,0,8 accounts (z-score 3.3)
+access_outlier,Medium,E0205,Erin Warner,Finance,8,0,8 accounts (z-score 3.3)
+access_outlier,Medium,E0309,Kiara Mcintyre,Legal,8,0,8 accounts (z-score 3.3)
+access_outlier,Medium,E0370,Sabrina Austin,Finance,8,0,8 accounts (z-score 3.3)
